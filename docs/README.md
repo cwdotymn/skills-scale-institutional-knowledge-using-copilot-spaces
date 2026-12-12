@@ -1,5 +1,9 @@
 # OctoAcme Project Management Docs
 
+## Purpose
+
+This README is the entry point to OctoAcme's project management guidance. Use it for a concise overview, then follow the linked documents for detailed workflows, roles, templates, and checklists.
+
 ## Project Management Processes
 
 OctoAcme projects follow an iterative lifecycle that begins with initiation and moves through planning, execution, release, and retrospective. Initiation validates the business need, success metrics, stakeholders, initial risks, and a go/no-go decision before planning begins. Approved work is broken into prioritized, estimable backlog items with clear acceptance criteria and a documented Definition of Done. Planning establishes dependencies, milestones, release expectations, capacity, and an initial test or quality approach.
